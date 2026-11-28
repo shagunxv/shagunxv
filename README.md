@@ -29,17 +29,20 @@ Upload a CSV, pick a target, and AutoDS handles preprocessing, detects classific
 **Stack:** Python · Flask · scikit-learn · Pandas · NumPy · Matplotlib · Seaborn
 🔗 [Live demo](https://autods-vjrn.onrender.com)
 
-### 📝 [AI Notes Assistant](https://github.com/shagunxv/AI_Notes_Assistant)
-[One line: what it does and the problem it solves.]
-**Stack:** Python · [add libraries/APIs]
+### 📝 [AI Notes Assistant]
+Upload PDF documents and generate concise AI-powered summaries, helping students understand lengthy study materials and revise more efficiently. Stack: Python · Streamlit · AI/LLM APIs
 
-### 💬 [chatX](https://github.com/shagunxv/chatX)
-[One line: what it does.]
-**Stack:** [add stack]
+🔗 GitHub Repository | Live Demo
 
-### 📋 [PasteApp](https://github.com/shagunxv/PasteApp)
-[One line: what it does.]
-**Stack:** [add stack]
+### 💬 [chatX]
+A full-stack messaging application that enables users to communicate in real time through a responsive chat interface and instant message delivery. Stack: React.js · Node.js · Express.js · Socket.IO · MongoDB
+
+🔗 GitHub Repository | Live Demo
+
+###📋 [PasteApp V2]
+A web application that allows users to create, save, view, update, and manage text snippets with persistent storage and an intuitive interface. Stack: React.js · Redux Toolkit · Tailwind CSS · JavaScript
+
+🔗 GitHub Repository | Live Demo
 
 ---
 
