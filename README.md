@@ -38,7 +38,7 @@ An AI-powered academic notes assistant that extracts text from uploaded PDF note
 **Stack:** Python · Streamlit · PyPDF2 · Gemini API
 🔗 [Live demo](https://summary-pdf.streamlit.app/)
 
-### 📋 [PasteApp](https://github.com/shagunxv/PasteApp.V2) — Full-Stack Snippet Manager
+### 📋 [PasteAppV2](https://github.com/shagunxv/PasteApp.V2) — Full-Stack Snippet Manager
 A full-stack web app to create, manage and share text snippets, with user registration, JWT-based login and a welcome email on sign-up.
 **Stack:** React · Node.js · Express · MongoDB · JWT
 🔗 [Live demo](https://paste-app-v2-omega.vercel.app)
